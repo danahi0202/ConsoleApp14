@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp14/ConsoleApp14.csproj" />
+  <Project Path="homework/homework.csproj" />
+  <Project Path="WinFormsApp1/WinFormsApp1.csproj" />
+</Solution>
